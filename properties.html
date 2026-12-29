@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Hub</title>
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+  <!-- Navbar (Bootstrap) -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-houses-fill me-1 text-warning"></i>Property<span>Hub</span>
+      </a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="agents.html">Agents</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a href="login.html" class="btn btn-outline-light btn-sm px-3 me-2">Login</a>
+            <a href="register.html" class="btn btn-warning btn-sm px-3 fw-semibold">Register</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Page Banner (Pure HTML) -->
+  <header class="page-banner">
+    <div class="ph-container">
+      <h1>Explore All Properties</h1>
+      <p>Search, filter, and sort verified Houses, Flats, and Plots across Pakistan.</p>
+    </div>
+  </header>
+
+  <!-- Filter & Listings Section (Pure HTML) -->
+  <main class="ph-section">
+    <div class="ph-container">
+
+      <!-- Search, Filter & Sort Bar -->
+      <div class="filter-bar">
+        <div class="filter-grid">
+          <div class="filter-field">
+            <label for="searchInput">Search Location or Title</label>
+            <input type="text" id="searchInput" placeholder="e.g., DHA, Clifton, Corner..." />
+          </div>
+
+          <div class="filter-field">
+            <label for="cityFilter">City</label>
+            <select id="cityFilter">
+              <option value="">All Cities</option>
+              <option value="Lahore">Lahore</option>
+              <option value="Karachi">Karachi</option>
+              <option value="Islamabad">Islamabad</option>
+              <option value="Rawalpindi">Rawalpindi</option>
+              <option value="Faisalabad">Faisalabad</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="typeFilter">Property Type</label>
+            <select id="typeFilter">
+              <option value="">All Types</option>
+              <option value="House">House</option>
+              <option value="Flat">Flat</option>
+              <option value="Plot">Plot</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <label for="sortFilter">Sort by Price</label>
+            <select id="sortFilter">
+              <option value="default">Default Order</option>
+              <option value="low-to-high">Price: Low to High</option>
+              <option value="high-to-low">Price: High to Low</option>
+            </select>
+          </div>
+
+          <div class="filter-field">
+            <button type="button" id="resetFilters" class="ph-btn ph-btn-outline">Reset</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Results Count -->
+      <div class="results-bar">
+        <span id="resultsCount">Showing <strong>0</strong> properties</span>
+        <span><i class="bi bi-heart-fill" style="color: #dc3545;"></i> Click heart to save favorites</span>
+      </div>
+
+      <!-- Dynamic Properties Grid (JavaScript se 12 cards yahan load honge) -->
+      <div class="properties-grid" id="all-properties-grid">
+        <div class="no-results">
+          <i class="bi bi-hourglass-split"></i>
+          <h3>Loading Properties....</h3>
+          <p>Please wait a moment while we fetch the latest verified listings for you.</p>
+        </div>
+      </div>
+
+    </div>
+  </main>
+ <!-- Shared Footer (Pure HTML) -->
+  <footer class="ph-footer">
+    <div class="ph-container">
+      <div class="footer-grid">
+        <div>
+          <h5><i class="bi bi-houses-fill accent-icon"></i>Property<span style="color: var(--accent);">Hub</span></h5>
+          <p>Pakistan's trusted mock real estate platform for Houses, Flats, and Plots.</p>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">Properties</a></li>
+            <li><a href="agents.html">Agents</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Top Cities</h5>
+          <ul>
+            <li><a href="properties.html?city=Lahore">Lahore</a></li>
+            <li><a href="properties.html?city=Karachi">Karachi</a></li>
+            <li><a href="properties.html?city=Islamabad">Islamabad</a></li>
+            <li><a href="properties.html?city=Rawalpindi">Rawalpindi</a></li>
+            <li><a href="properties.html?city=Faisalabad">Faisalabad</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact Info</h5>
+          <p><i class="bi bi-geo-alt-fill accent-icon"></i>Main Boulevard, Gulberg III, Lahore</p>
+          <p><i class="bi bi-telephone-fill accent-icon"></i>+92 300 1234567</p>
+          <p><i class="bi bi-envelope-fill accent-icon"></i>info@propertyhub.pk</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 PropertyHub. All rights reserved.</p>
+    </div>
+  </footer>
+    <!-- Bootstrap 5 JS (Sirf Navbar toggle ke liye) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

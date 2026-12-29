@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Hub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <!-- Navbar (Bootstrap) -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-houses-fill me-1 text-warning"></i>Property<span>Hub</span>
+      </a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="agents.html">Agents</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a href="login.html" class="btn btn-outline-light btn-sm px-3 me-2">Login</a>
+            <a href="register.html" class="btn btn-warning btn-sm px-3 fw-semibold">Register</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Page Banner (Pure HTML) -->
+  <header class="page-banner">
+    <div class="ph-container">
+      <h1 id="detail-banner-title">Property Details</h1>
+      <p><a href="properties.html" style="color: var(--accent);">&larr; Back to All Properties</a></p>
+    </div>
+  </header>
+
+  <!-- Main Content (Pure HTML) -->
+  <main class="ph-section">
+    <div class="ph-container">
+      <div class="detail-layout">
+
+        <!-- Left Column: Gallery + Specs + Description -->
+        <div>
+          <div class="detail-card">
+            <img id="mainGalleryImg" class="gallery-main"
+              src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80"
+              alt="Property Main Image" />
+            <div class="gallery-thumbs" id="galleryThumbs">
+              <img class="gallery-thumb active"
+                src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=400&q=80"
+                alt="Thumb 1" />
+              <img class="gallery-thumb"
+                src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=400&q=80"
+                alt="Thumb 2" />
+              <img class="gallery-thumb"
+                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=400&q=80"
+                alt="Thumb 3" />
+              <img class="gallery-thumb"
+                src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=400&q=80"
+                alt="Thumb 4" />
+            </div>
+          </div>
+
+          <div class="detail-card">
+            <div class="detail-top">
+              <div>
+                <span class="property-badge" style="position: static; display: inline-block; margin-bottom: 8px;"
+                  id="detail-type">House</span>
+                <h2 class="detail-title" id="detail-title">1 Kanal Modern Villa</h2>
+                <p class="property-location" id="detail-location"><i class="bi bi-geo-alt-fill"></i>DHA Phase 6, Lahore
+                </p>
+              </div>
+              <div class="detail-price" id="detail-price">PKR 4.50 Crore</div>
+            </div>
+
+            <div class="specs-grid">
+              <div class="spec-box">
+                <i class="bi bi-door-open"></i>
+                <strong id="detail-rooms">5</strong>
+                <span>Bedrooms</span>
+              </div>
+              <div class="spec-box">
+                <i class="bi bi-droplet"></i>
+                <strong id="detail-baths">6</strong>
+                <span>Bathrooms</span>
+              </div>
+              <div class="spec-box">
+                <i class="bi bi-aspect-ratio"></i>
+                <strong id="detail-area">1 Kanal</strong>
+                <span>Area</span>
+              </div>
+              <div class="spec-box">
+                <i class="bi bi-building"></i>
+                <strong id="detail-city">Lahore</strong>
+                <span>City</span>
+              </div>
+            </div>
+
+            <h3 style="color: var(--primary); font-size: 1.2rem; margin-bottom: 8px;">Description</h3>
+            <p id="detail-description" style="color: var(--muted-text);">
+              Spacious modern villa with imported fittings, wide driveway, servant quarters, and easy access to parks
+              and commercial market.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Column: Agent Card + Enquiry Form -->
+        <aside>
+          <div class="sidebar-card">
+            <h3 style="color: var(--primary); font-size: 1.15rem; margin-bottom: 14px;">Listing Agent</h3>
+            <div class="agent-box">
+              <img id="agent-img" class="agent-avatar"
+                src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=300&q=80"
+                alt="Agent Photo" />
+              <div>
+                <div class="agent-name" id="agent-name">Tariq Mahmood</div>
+                <div class="agent-role" id="agent-city">Senior Advisor — Lahore</div>
+                <div style="font-size: 0.88rem; color: var(--primary); margin-top: 3px;" id="agent-phone">
+                  <i class="bi bi-telephone-fill"></i> +92 300 4455667
+                </div>
+              </div>
+            </div>
+            <a href="agents.html" class="ph-btn ph-btn-outline ph-btn-full">View All Agents</a>
+          </div>
+
+          <div class="sidebar-card">
+            <h3 style="color: var(--primary); font-size: 1.15rem; margin-bottom: 14px;">Send Enquiry</h3>
+            <form id="enquiryForm" novalidate>
+              <div class="ph-form-group">
+                <label for="enqName">Full Name</label>
+                <input type="text" id="enqName" placeholder="Your name" />
+                <small class="form-error" id="enqNameError"></small>
+              </div>
+              <div class="ph-form-group">
+                <label for="enqEmail">Email Address</label>
+                <input type="email" id="enqEmail" placeholder="name@example.com" />
+                <small class="form-error" id="enqEmailError"></small>
+              </div>
+              <div class="ph-form-group">
+                <label for="enqPhone">Phone Number</label>
+                <input type="text" id="enqPhone" placeholder="0300-1234567" />
+                <small class="form-error" id="enqPhoneError"></small>
+              </div>
+              <div class="ph-form-group">
+                <label for="enqMessage">Message</label>
+                <textarea id="enqMessage" rows="3" placeholder="I would like to visit this property..."></textarea>
+                <small class="form-error" id="enqMessageError"></small>
+              </div>
+              <button type="submit" class="ph-btn ph-btn-accent ph-btn-full">Submit Enquiry</button>
+              <div id="enqSuccess" class="form-success" style="display: none;"></div>
+            </form>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+  <footer class="ph-footer">
+    <div class="ph-container">
+      <div class="footer-grid">
+        <div>
+          <h5><i class="bi bi-houses-fill accent-icon"></i>Property<span style="color: var(--accent);">Hub</span></h5>
+          <p>Pakistan's trusted mock real estate platform for Houses, Flats, and Plots.</p>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">Properties</a></li>
+            <li><a href="agents.html">Agents</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Top Cities</h5>
+          <ul>
+            <li><a href="properties.html?city=Lahore">Lahore</a></li>
+            <li><a href="properties.html?city=Karachi">Karachi</a></li>
+            <li><a href="properties.html?city=Islamabad">Islamabad</a></li>
+            <li><a href="properties.html?city=Rawalpindi">Rawalpindi</a></li>
+            <li><a href="properties.html?city=Faisalabad">Faisalabad</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact Info</h5>
+          <p><i class="bi bi-geo-alt-fill accent-icon"></i>Main Boulevard, Gulberg III, Lahore</p>
+          <p><i class="bi bi-telephone-fill accent-icon"></i>+92 300 1234567</p>
+          <p><i class="bi bi-envelope-fill accent-icon"></i>info@propertyhub.pk</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 PropertyHub. All rights reserved.</p>
+    </div>
+  </footer>
+  <!-- Bootstrap 5 JS (Sirf Navbar toggle ke liye) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

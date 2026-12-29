@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Property Hub</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+  <!-- Navbar (Bootstrap) -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <i class="bi bi-houses-fill me-1 text-warning"></i>Property<span>Hub</span>
+      </a>
+      <button class="navbar-toggler bg-light" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="properties.html">Properties</a></li>
+          <li class="nav-item"><a class="nav-link" href="agents.html">Agents</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <a href="login.html" class="btn btn-outline-light btn-sm px-3 me-2">Login</a>
+            <a href="register.html" class="btn btn-warning btn-sm px-3 fw-semibold">Register</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero + Search Bar (Pure HTML) -->
+  <header class="hero-section">
+    <div class="ph-container">
+      <div class="hero-text">
+        <h1>Find Your Dream Home in Pakistan</h1>
+        <p>Verified Houses, Flats, and Plots in Lahore, Karachi, Islamabad, Rawalpindi, and Faisalabad.</p>
+      </div>
+
+      <form action="properties.html" method="GET" class="search-box">
+        <div class="search-grid">
+          <div class="search-field">
+            <label for="city">City</label>
+            <select id="city" name="city">
+              <option value="">All Cities</option>
+              <option value="Lahore">Lahore</option>
+              <option value="Karachi">Karachi</option>
+              <option value="Islamabad">Islamabad</option>
+              <option value="Rawalpindi">Rawalpindi</option>
+              <option value="Faisalabad">Faisalabad</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="type">Property Type</label>
+            <select id="type" name="type">
+              <option value="">All Types</option>
+              <option value="House">House</option>
+              <option value="Flat">Flat</option>
+              <option value="Plot">Plot</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <label for="budget">Max Budget (PKR)</label>
+            <select id="budget" name="budget">
+              <option value="">Any Budget</option>
+              <option value="10000000">Up to 1 Crore</option>
+              <option value="25000000">Up to 2.5 Crore</option>
+              <option value="50000000">Up to 5 Crore</option>
+              <option value="100000000">Up to 10 Crore</option>
+            </select>
+          </div>
+          <div class="search-field">
+            <button type="submit" class="ph-btn ph-btn-accent ph-btn-full">
+              <i class="bi bi-search"></i> Search Property
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </header>
+
+  <!-- Featured Properties (Pure HTML) -->
+  <section class="ph-section">
+    <div class="ph-container">
+      <div class="section-header">
+        <h2 class="section-title">Featured Properties</h2>
+        <p class="section-subtitle">Handpicked listings from top communities</p>
+      </div>
+
+      <div class="properties-grid" id="featured-properties">
+        <!-- sample-card 1 -->
+        <article class="property-card">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80"
+              alt="Modern Villa DHA Lahore" />
+            <span class="property-badge">House</span>
+            <button class="fav-btn" title="Favorite"><i class="bi bi-heart-fill"></i></button>
+          </div>
+          <div class="property-body">
+            <div class="property-price">PKR 4.50 Crore</div>
+            <h3 class="property-title">1 Kanal Modern Villa</h3>
+            <p class="property-location"><i class="bi bi-geo-alt-fill"></i>DHA Phase 6, Lahore</p>
+            <div class="property-meta">
+              <span><i class="bi bi-door-open"></i> 5 Beds</span>
+              <span><i class="bi bi-droplet"></i> 6 Baths</span>
+              <span><i class="bi bi-aspect-ratio"></i> 1 Kanal</span>
+            </div>
+          </div>
+          <div class="property-footer">
+            <a href="property-detail.html?id=1" class="ph-btn ph-btn-primary ph-btn-full">View Details</a>
+          </div>
+        </article>
+        <!-- sample-card 2 -->
+        <article class="property-card">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=800&q=80"
+              alt="Sea View Apartment Clifton Karachi" />
+            <span class="property-badge">Flat</span>
+            <button class="fav-btn" title="Favorite"><i class="bi bi-heart-fill"></i></button>
+          </div>
+          <div class="property-body">
+            <div class="property-price">PKR 2.10 Crore</div>
+            <h3 class="property-title">Sea View 3-Bed Apartment</h3>
+            <p class="property-location"><i class="bi bi-geo-alt-fill"></i>Clifton Block 4, Karachi</p>
+            <div class="property-meta">
+              <span><i class="bi bi-door-open"></i> 3 Beds</span>
+              <span><i class="bi bi-droplet"></i> 3 Baths</span>
+              <span><i class="bi bi-aspect-ratio"></i> 2200 Sqft</span>
+            </div>
+          </div>
+          <div class="property-footer">
+            <a href="property-detail.html?id=2" class="ph-btn ph-btn-primary ph-btn-full">View Details</a>
+          </div>
+        </article>
+        <!-- sample-card 3 -->
+        <article class="property-card">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80"
+              alt="10 Marla House Islamabad" />
+            <span class="property-badge">House</span>
+            <button class="fav-btn" title="Favorite"><i class="bi bi-heart-fill"></i></button>
+          </div>
+          <div class="property-body">
+            <div class="property-price">PKR 3.80 Crore</div>
+            <h3 class="property-title">10 Marla Corner House</h3>
+            <p class="property-location"><i class="bi bi-geo-alt-fill"></i>Sector F-11, Islamabad</p>
+            <div class="property-meta">
+              <span><i class="bi bi-door-open"></i> 4 Beds</span>
+              <span><i class="bi bi-droplet"></i> 5 Baths</span>
+              <span><i class="bi bi-aspect-ratio"></i> 10 Marla</span>
+            </div>
+          </div>
+          <div class="property-footer">
+            <a href="property-detail.html?id=3" class="ph-btn ph-btn-primary ph-btn-full">View Details</a>
+          </div>
+        </article>
+        <!-- Sample Card 4 -->
+        <article class="property-card">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80"
+              alt="5 Marla House Bahria Town Rawalpindi" />
+            <span class="property-badge">House</span>
+            <button class="fav-btn" title="Favorite"><i class="bi bi-heart-fill"></i></button>
+          </div>
+          <div class="property-body">
+            <div class="property-price">PKR 1.85 Crore</div>
+            <h3 class="property-title">5 Marla Designer House</h3>
+            <p class="property-location"><i class="bi bi-geo-alt-fill"></i>Bahria Town Phase 7, Rawalpindi</p>
+            <div class="property-meta">
+              <span><i class="bi bi-door-open"></i> 3 Beds</span>
+              <span><i class="bi bi-droplet"></i> 4 Baths</span>
+              <span><i class="bi bi-aspect-ratio"></i> 5 Marla</span>
+            </div>
+          </div>
+          <div class="property-footer">
+            <a href="property-detail.html?id=4" class="ph-btn ph-btn-primary ph-btn-full">View Details</a>
+          </div>
+        </article>
+
+        <!-- Sample Card 5 -->
+        <article class="property-card">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80"
+              alt="Residential Plot Canal Road Faisalabad" />
+            <span class="property-badge">Plot</span>
+            <button class="fav-btn" title="Favorite"><i class="bi bi-heart-fill"></i></button>
+          </div>
+          <div class="property-body">
+            <div class="property-price">PKR 95 Lac</div>
+            <h3 class="property-title">10 Marla Residential Plot</h3>
+            <p class="property-location"><i class="bi bi-geo-alt-fill"></i>Canal Road, Faisalabad</p>
+            <div class="property-meta">
+              <span><i class="bi bi-compass"></i> East Open</span>
+              <span><i class="bi bi-map"></i> Corner</span>
+              <span><i class="bi bi-aspect-ratio"></i> 10 Marla</span>
+            </div>
+          </div>
+          <div class="property-footer">
+            <a href="property-detail.html?id=5" class="ph-btn ph-btn-primary ph-btn-full">View Details</a>
+          </div>
+        </article>
+
+        <!-- Sample Card 6 -->
+        <article class="property-card">
+          <div class="property-img-wrapper">
+            <img src="https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=800&q=80"
+              alt="2-Bed Flat Gulberg Lahore" />
+            <span class="property-badge">Flat</span>
+            <button class="fav-btn" title="Favorite"><i class="bi bi-heart-fill"></i></button>
+          </div>
+          <div class="property-body">
+            <div class="property-price">PKR 1.45 Crore</div>
+            <h3 class="property-title">Furnished 2-Bed Flat</h3>
+            <p class="property-location"><i class="bi bi-geo-alt-fill"></i>Gulberg III, Lahore</p>
+            <div class="property-meta">
+              <span><i class="bi bi-door-open"></i> 2 Beds</span>
+              <span><i class="bi bi-droplet"></i> 2 Baths</span>
+              <span><i class="bi bi-aspect-ratio"></i> 1350 Sqft</span>
+            </div>
+          </div>
+          <div class="property-footer">
+            <a href="property-detail.html?id=6" class="ph-btn ph-btn-primary ph-btn-full">View Details</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="center-action">
+        <a href="properties.html" class="ph-btn ph-btn-outline">View All Properties</a>
+      </div>
+    </div>
+  </section>
+  <!-- Testimonials (Pure HTML) -->
+  <section class="ph-section ph-section-white">
+    <div class="ph-container">
+      <div class="section-header">
+        <h2 class="section-title">What Our Clients Say</h2>
+        <p class="section-subtitle">Trusted by families across Pakistan</p>
+      </div>
+
+      <div class="testimonials-grid">
+          <!-- testimonial-1  -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+              class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text">"PropertyHub made buying our 10 Marla house in Lahore simple and transparent."</p>
+          <div class="testimonial-author">Ahmed Raza</div>
+          <div class="testimonial-city">Lahore</div>
+        </div>
+  <!-- testimonial-2  -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+              class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text">"Found a great plot investment in Islamabad within a week."</p>
+          <div class="testimonial-author">Sana Malik</div>
+          <div class="testimonial-city">Islamabad</div>
+        </div>
+          <!-- testimonial-3  -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i
+              class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+          </div>
+          <p class="testimonial-text">"Sold my apartment in Clifton Karachi faster than expected."</p>
+          <div class="testimonial-author">Bilal Siddiqui</div>
+          <div class="testimonial-city">Karachi</div>
+        </div>
+         <!-- testimonial-4  -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text">"As an overseas Pakistani, I needed a reliable platform to invest in Rawalpindi. The team kept me updated at every step."</p>
+          <div class="testimonial-author">Faisal Mahmood</div>
+          <div class="testimonial-city">Rawalpindi</div>
+        </div>
+             <!-- testimonial-5  -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+          </div>
+          <p class="testimonial-text">"We found a spacious 10 Marla plot on Canal Road at a very fair price. Smooth process and genuine listings."</p>
+          <div class="testimonial-author">Hina Tariq</div>
+          <div class="testimonial-city">Faisalabad</div>
+        </div>
+              <!-- testimonial-6  -->
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+          </div>
+          <p class="testimonial-text">"The filters and favorite option saved me so much time while shortlisting family homes in DHA Lahore."</p>
+          <div class="testimonial-author">Zainab Aslam</div>
+          <div class="testimonial-city">Lahore</div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <!-- Footer (Pure HTML) -->
+  <footer class="ph-footer">
+    <div class="ph-container">
+      <div class="footer-grid">
+        <div>
+          <h5><i class="bi bi-houses-fill accent-icon"></i>Property<span style="color: var(--accent);">Hub</span></h5>
+          <p>Pakistan's trusted mock real estate platform for Houses, Flats, and Plots.</p>
+        </div>
+        <div>
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="properties.html">Properties</a></li>
+            <li><a href="agents.html">Agents</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Top Cities</h5>
+          <ul>
+            <li><a href="properties.html?city=Lahore">Lahore</a></li>
+            <li><a href="properties.html?city=Karachi">Karachi</a></li>
+            <li><a href="properties.html?city=Islamabad">Islamabad</a></li>
+            <li><a href="properties.html?city=Rawalpindi">Rawalpindi</a></li>
+            <li><a href="properties.html?city=Faisalabad">Faisalabad</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Contact Info</h5>
+          <p><i class="bi bi-geo-alt-fill accent-icon"></i>Main Boulevard, Gulberg III, Lahore</p>
+          <p><i class="bi bi-telephone-fill accent-icon"></i>+92 300 1234567</p>
+          <p><i class="bi bi-envelope-fill accent-icon"></i>info@propertyhub.pk</p>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 PropertyHub. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
